@@ -1,7 +1,7 @@
 <!-- Header: Native ASCII Art Banner + Animated Typing Subtitle -->
-```text
-<h1 align="center"><code>ALPHRED-X</code></h1>
-```
+<p align="center">
+  <img src="./banner.svg" alt="ALPHRED-X" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=%5Broot%40archlinux+%7E%5D%23+whoami;Aman+Prajapati+%7C+CS+Undergrad;Aspiring+Security+Analyst;Cybersecurity+%7C+Digital+Forensics+%7C+Mesh+Networking" alt="Aman Prajapati | Aspiring Security Analyst" />
