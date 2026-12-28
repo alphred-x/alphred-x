@@ -19,7 +19,7 @@
 
 [NAME]       Aman Prajapati
 [EDUCATION]  B.Tech CSE @ Galgotias University
-[ROLE]       Aspiring Security Analyst | Proprietor @ SKR Roadlines
+[ROLE]       Aspiring Security Analyst |
 [INTERESTS]  Cybersecurity, Digital Forensics, VAPT, CTFs, Offline Systems
 [STATUS]     Building resilient tools & breaking things (ethically)
 ```
