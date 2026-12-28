@@ -1,7 +1,6 @@
 <!-- Header Banner (Terminal Typing Effect) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%5Broot%40archlinux+%7E%5D%23+whoami;Aman+Prajapati+%7C+CS+Undergrad;Aspiring+Security+Analyst;Cybersecurity+%7C+Digital+Forensics+%7C+Mesh+Networking" alt="Typing SVG" />
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=%5Broot%40archlinux+%7E%5D%23+whoami;Aman+Prajapati+%7C+CS+Undergrad;Aspiring+Security+Analyst;Cybersecurity+%7C+Digital+Forensics+%7C+Mesh+Networking" alt="Typing SVG" />
 <!-- Social / Status Badges -->
 <p align="center">
   <img src="[https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white](https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)" />
